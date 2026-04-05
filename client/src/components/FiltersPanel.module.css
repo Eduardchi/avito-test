@@ -1,0 +1,13 @@
+.panel {
+  padding: 16px;
+  position: sticky;
+  top: 16px;
+}
+
+.divider {
+  margin: 12px 0 !important;
+}
+
+.resetButton {
+  margin-top: 16px;
+}
